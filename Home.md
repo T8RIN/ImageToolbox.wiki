@@ -1,4 +1,5 @@
 ## Welcome to ImageToolbox Wiki
+Here you can find answers for frequently asked questions, and other useful info
 
 ### Navigation
 
