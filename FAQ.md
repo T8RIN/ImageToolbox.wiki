@@ -15,3 +15,6 @@
 
 ### How to support translation?
 > App have hosted Weblate, more details in [Readme](https://github.com/T8RIN/ImageToolbox?tab=readme-ov-file#-translation)
+
+### OCR languages don't downloading, what i can do?
+> Import data manually by this [tutorial](https://github.com/T8RIN/ImageToolbox/wiki/Manually-download-OCR-data)
