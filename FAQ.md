@@ -21,7 +21,7 @@
 
 ### How can I verify my download of ImageToolbox is legitimate?
 
-> ImageToolbox's signing certificate hash can be verified by using [apksigner](https://developer.android.com/studio/command-line/apksigner#usage-verify) with the `--print-certs` option. Certificate hashes are published here, and in [Readme](https://github.com/accrescent/accrescent#signing-certificate-hash)
+> ImageToolbox's signing certificate hash can be verified by using [apksigner](https://developer.android.com/studio/command-line/apksigner#usage-verify) with the `--print-certs` option. Certificate hashes are published here, and in [Readme](https://github.com/T8RIN/ImageToolbox?tab=readme-ov-file#-signing-certificate-hashes)
 
 You should check the certificate hash from a different source than you got the app from. For example, if you download ImageToolbox, you should verify the certificate hash from here to distrust the server. _(Note that PlayStore and F-Droid are signing apks by own unique certificates)_
 
